@@ -148,7 +148,9 @@ venv.bak/
 .spyderproject
 .spyproject
 
-.jpg
+*.jpg
+*.jpeg
+*.png
 # Rope project settings
 .ropeproject
 
