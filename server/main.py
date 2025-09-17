@@ -1,4 +1,12 @@
-from modules.camera_client import get_photo_from_pi, save_photo, show_photo
+import sys
+import os
+
+# Получаем абсолютный путь к текущей директории (папке server)
+current_dir = os.path.dirname(os.path.abspath(__file__))
+# Добавляем саму папку server в путь поиска модулей
+sys.path.append(current_dir)
+
+from modules.get_photo import get_photo_from_pi, save_photo, show_photo
 
 def main():
     """
@@ -12,6 +20,7 @@ def main():
         
         # Сохраняем фото в файл
         save_photo(image, "photo_from_pi.jpg")
+
         
         # Показываем фото (опционально)
         show_photo(image)
